@@ -75,7 +75,6 @@ The candidate findings represent computational predictions and require further v
 
 ## Repository Structure
 
-```text
 ecoli-antimicrobial-resistance-analysis/
 │
 ├── README.md
@@ -83,17 +82,10 @@ ecoli-antimicrobial-resistance-analysis/
 ├── report/
 │   └── Ecoli_AMR_Project_Report.pdf
 │
-├── data/
-│   ├── E_coli_comparative_metadata_cleaned.xlsx
-│   ├── EC01-EC10_CARD_70_feature_master_audit.xlsx
-│   └── EC01-EC10_curated_shortlist_analysis.xlsx
-│
-├── figures/
-│
-├── references/
-│
-└── LICENSE
-```
+└── data/
+    ├── E_coli_comparative_metadata_cleaned.xlsx
+    ├── EC01-EC10_CARD_70_feature_master_audit.xlsx
+    └── EC01-EC10_curated_shortlist_analysis.xlsx
 
 ## Limitations
 
